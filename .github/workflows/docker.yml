@@ -11,7 +11,7 @@ on:
       - master
 env:
   FOLDER: template
-  OLS_VERSION: 1.9.5
+  OLS_VERSION: 1.9.6
 
 jobs:
   test:
